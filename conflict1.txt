@@ -1,1 +1,1 @@
-this file is changed
+this is a new content in conflict file.
